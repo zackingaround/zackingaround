@@ -32,7 +32,7 @@
     <p align="center">$${\color{#89AF9A}\textbf{𝙄𝙩𝙖𝙡𝙞𝙖𝙣, 𝙗𝙪𝙩 𝙄 𝙙𝙤 𝙨𝙥𝙚𝙖𝙠 𝙀𝙣𝙜𝙡𝙞𝙨𝙝 𝙛𝙡𝙪𝙚𝙣𝙩𝙡𝙮}}$$
     <p align="center">$${\color{#89AF9A}\textbf{𝘿𝙞𝙜𝙞𝙩𝙖𝙡 𝙖𝙧𝙩𝙞𝙨𝙩 𝙤𝙛 7 𝙮𝙚𝙖𝙧𝙨 𝙖𝙡𝙩𝙝𝙤𝙪𝙜𝙝 𝙄 𝙛𝙞𝙣𝙞𝙨𝙝 𝙖 𝙙𝙧𝙖𝙬𝙞𝙣𝙜 𝙚𝙫𝙚𝙧𝙮 𝙛𝙚𝙬 𝙢𝙤𝙣𝙩𝙝𝙨}}$$
     <p align="center">$${\color{#89AF9A}\textbf{𝙄𝙣 𝙖 4 𝙮𝙚𝙖𝙧 𝙡𝙤𝙣𝙜 𝙧𝙚𝙡𝙖𝙩𝙞𝙤𝙣𝙨𝙝𝙞𝙥 !}}$$
-    <p align="center">$${\color{#89AF9A}\textbf{𝙀𝙢𝙥𝙡𝙤𝙮𝙚𝙙, 𝙬𝙤𝙧𝙠𝙚𝙙 5 𝙟𝙤𝙗𝙨 𝙨𝙤 𝙛𝙖𝙧}}$$
+    <p align="center">$${\color{#89AF9A}\textbf{𝙀𝙢𝙥𝙡𝙤𝙮𝙚𝙙, 𝙬𝙤𝙧𝙠𝙚𝙙 6 𝙟𝙤𝙗𝙨 𝙨𝙤 𝙛𝙖𝙧}}$$
     <p align="center">$${\color{#89AF9A}\textbf{𝘽𝙞𝙧𝙩𝙝𝙙𝙖𝙮 : 29/11/04}}$$
     <p align="center">$${\color{#89AF9A}\textbf{𝘿𝙤𝙣'𝙩 𝙡𝙚𝙩 𝙢𝙚 𝙗𝙚𝙞𝙣𝙜 𝙖 𝙨𝙮𝙨𝙩𝙚𝙢 𝙖𝙛𝙛𝙚𝙘𝙩 𝙩𝙝𝙚 𝙬𝙖𝙮 𝙮𝙤𝙪 𝙩𝙧𝙚𝙖𝙩 𝙢𝙚}}$$
     <p align="center">$${\color{#89AF9A}\textbf{𝙋𝙡𝙚𝙖𝙨𝙚 𝙞𝙣𝙩𝙚𝙧𝙖𝙘𝙩 𝙬𝙞𝙩𝙝 𝙢𝙚 𝙖𝙨 𝙮𝙤𝙪 𝙬𝙤𝙪𝙡𝙙 𝙬𝙞𝙩𝙝 𝙖𝙣𝙮 𝙣𝙤𝙧𝙢𝙖𝙡 𝙥𝙚𝙧𝙨𝙤𝙣}}$$
