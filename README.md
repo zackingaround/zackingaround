@@ -147,7 +147,7 @@
 </p>
 <div align= "center">
 
-  $${\color{#89AF9A}\textbf{𝘾𝙖𝙥𝙤 𝙖𝙣𝙙 𝙀𝙡𝙡𝙞𝙤𝙩 𝙙𝙚𝙨𝙞𝙜𝙣𝙨 𝙗𝙚𝙡𝙤𝙣𝙜 𝙩𝙤}}$$ [@𝙡𝙤𝙫𝙞𝙣𝙜𝙡3𝙩𝙩𝙚𝙧𝙨](https://github.com/lovingl3tters) $${\color{#89AF9A}\textbf{^_^}}$$
+  $${\color{#549480}\textbf{𝘾𝙖𝙥𝙤 𝙖𝙣𝙙 𝙀𝙡𝙡𝙞𝙤𝙩 𝙙𝙚𝙨𝙞𝙜𝙣𝙨 𝙗𝙚𝙡𝙤𝙣𝙜 𝙩𝙤}}$$ [@𝙡𝙤𝙫𝙞𝙣𝙜𝙡3𝙩𝙩𝙚𝙧𝙨](https://github.com/lovingl3tters) $${\color{#549480}\textbf{!}}$$
   <p align="center"><img width="2500" alt="for markus" src="https://github.com/user-attachments/assets/d4c8f6f6-dce2-435c-94b8-bd231414f4e7" />
   <p align="center"><img width="2500" alt="ellertrapped" src="https://github.com/user-attachments/assets/d159e047-188a-4fe0-beb1-014eef96878f" />
   <p align="center"><img width="2000" alt="salvatore" src="https://github.com/user-attachments/assets/888b4ec8-2602-4874-8fe7-2b90f5e78e6a" />
